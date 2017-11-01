@@ -10,4 +10,5 @@
 | メソッド名       | lowercase_with_underscores  | def ham_egg(self):…                |
 | インスタンス変数名   | lowercase_with_underscores  | self.ham_egg = None                |
 | 定数          | UPPER_CASE_WITH_UNDERSCORES | HAM_EGG = "ham_egg"                |
+
 引用元: http://noisyobject.blogspot.jp/2011/05/python.html
