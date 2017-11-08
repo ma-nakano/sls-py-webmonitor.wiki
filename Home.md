@@ -15,4 +15,5 @@
 
 ## 環境変数
 aws lambda -> http://docs.aws.amazon.com/ja_jp/lambda/latest/dg/env_variables.html
+
 Serverless -> https://serverless.com/framework/docs/providers/aws/guide/variables/#referencing-environment-variables
