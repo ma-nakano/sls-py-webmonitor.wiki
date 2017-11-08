@@ -12,3 +12,7 @@
 | 定数          | UPPER_CASE_WITH_UNDERSCORES | HAM_EGG = "ham_egg"                |
 
 引用元: http://noisyobject.blogspot.jp/2011/05/python.html
+
+## 環境変数
+aws lambda -> http://docs.aws.amazon.com/ja_jp/lambda/latest/dg/env_variables.html
+Serverless -> https://serverless.com/framework/docs/providers/aws/guide/variables/#referencing-environment-variables
